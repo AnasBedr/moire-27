@@ -1,0 +1,4 @@
+state,preload_N,decay,gain
+idle,125,0.36,0.65
+line,135,0.57,1
+soak,145,0.68,1.2
